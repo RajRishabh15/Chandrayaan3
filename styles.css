@@ -161,6 +161,35 @@ footer {
     letter-spacing: 2px;
 }
 
+footer p {
+    margin: 0 0 10px 0;
+}
+
+footer a.old-site-btn {
+    display: inline-block;
+    padding: 7px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #00e5ff;
+    background: rgba(0, 229, 255, 0.12);
+    border: 1px solid rgba(0, 229, 255, 0.55);
+    border-radius: 999px;
+    transition: all 0.3s ease;
+}
+
+footer a.old-site-btn:hover {
+    color: #000;
+    background: #00e5ff;
+    border-color: #00e5ff;
+    box-shadow: 0 0 16px rgba(0, 229, 255, 0.6);
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
 /* Keyframe animations */
 @keyframes fadeIn {
     from {
