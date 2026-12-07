@@ -5,7 +5,11 @@ body {
     font-family: 'Poppins', sans-serif;
     margin: 0;
     padding: 0 0 120px 0;
-    background-image: url("https://wallpapercave.com/dwp1x/wp12566827.jpg");
+    background-image: url("ch3.jpg");
+    background-size: 50% 50%;
+    background-position: 0 0;
+    background-repeat: repeat;
+    background-attachment: fixed;
     color: #fff;
     cursor: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMyIgaGVpZ2h0PSIzMyIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjMDBlNWZmIiBkPSJNMTMuMTMgMjIuMTlMMTEuNSAxOC4zNkMxMy4wNyAxNy43OCAxNC41NCAxNyAxNS45IDE2LjA5TDEzLjEzIDIyLjE5TTUuNjQgMTIuNUwxLjgxIDEwLjg3TDcuOTEgOC4xQzcgOS40NiA2LjIyIDEwLjkzIDUuNjQgMTIuNU0yMS42MSAyLjM5QzIxLjYxIDIuMzkgMTYuNjYgLjI2OSAxMSA1Ljk0QzguODEgOC4xMyA3LjMyIDExLjE1IDcuOTYgMTQuMTFMMiAxNUw0LjQ3IDE3LjVMNS44OSAxNi4wOEw4LjYgMTguNzlMNy4xOCAyMC4yMUw5LjY5IDIyLjY4TDEwLjU5IDE2LjcxQzEzLjU2IDE3LjM1IDE2LjU4IDE1Ljg1IDE4Ljc3IDEzLjY2QzI0LjQ0IDggMjEuNjEgMi4zOSAyMS42MSAyLjM5TTE1LjgyIDkuNTlDMTQuOSA5LjU5IDE0LjE1IDguODQgMTQuMTUgNy45MkMxNC4xNSA3IDE0LjkgNi4yNSAxNS44MiA2LjI1QzE2Ljc0IDYuMjUgMTcuNSA3IDE3LjUgNy45MkMxNy41IDguODQgMTYuNzQgOS41OSAxNS44MiA5LjU5WiIvPjwvc3ZnPg==') 0 0, auto;
 }
